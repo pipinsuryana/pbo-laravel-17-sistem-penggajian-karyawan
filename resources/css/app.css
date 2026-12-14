@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Print styles for reports */
+@media print {
+    /* Hide sidebar and navigation */
+    aside,
+    header {
+        display: none !important;
+    }
+
+    /* Show print-only elements */
+    .print-only {
+        display: block !important;
+    }
+
+    /* Hide print-hidden elements */
+    .print-hidden {
+        display: none !important;
+    }
+
+    /* Adjust body and main */
+    body {
+        background: white !important;
+    }
+
+    main {
+        padding: 0 !important;
+    }
+
+    /* Table improvements */
+    table {
+        width: 100% !important;
+        border-collapse: collapse !important;
+        font-size: 10px !important;
+    }
+
+    th, td {
+        padding: 6px 8px !important;
+        border: 1px solid #cbd5e1 !important;
+    }
+
+    th {
+        background-color: #f1f5f9 !important;
+        font-weight: 600 !important;
+    }
+
+    /* Hide shadows and rounded corners for print */
+    * {
+        box-shadow: none !important;
+        border-radius: 0 !important;
+    }
+
+    /* Page setup */
+    @page {
+        margin: 1.5cm;
+        size: A4 landscape;
+    }
+}
+
+@media screen {
+    .print-only {
+        display: none;
+    }
+}
