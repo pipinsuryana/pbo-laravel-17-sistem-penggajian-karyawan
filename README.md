@@ -312,7 +312,7 @@ Letakkan berkas gambar tangkapan layar pada folder `docs/screenshots/` di root p
 | Data Tunjangan | ![Data Tunjangan](docs/screenshots/data-tunjangan.png) |
 | Data Potongan | ![Data Potongan](docs/screenshots/data-potongan.png) |
 | Proses Penggajian | ![Proses Penggajian](docs/screenshots/proses-penggajian.png) |
-| Detail Penggajian | <!-- TODO: ganti dengan ![Detail Penggajian](docs/screenshots/payroll-detail.png) --> |
+| Detail Penggajian | ![Detail Penggajian](docs/screenshots/detail-penggajian.png) |
 | Laporan Gaji | <!-- TODO: ganti dengan ![Laporan Gaji](docs/screenshots/payroll-reports.png) --> |
 
 ---
