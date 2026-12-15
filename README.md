@@ -117,7 +117,7 @@ Seluruh class berikut benar-benar ada pada kode sumber proyek:
 | 11 | Relasi Eloquent | `Employee ↔ Position/User/Payroll`, `Payroll ↔ Employee/PayrollDetail`, `Position ↔ Employee` (detail pada bagian Relasi Database) | `app/Models/` |
 | 12 | MVC & Service Layer | Model–View–Controller + `PayrollService`/`SalaryCalculator` + Form Request validation | `app/Models/`, `resources/views/`, `app/Http/Controllers/`, `app/Services/` |
 | 13 | Testing | 100 test (unit Domain + feature workflow/laporan) dengan SQLite in-memory — jalankan `php artisan test` | `tests/Unit/`, `tests/Feature/` |
-| 14 | Dokumentasi | README ini. **Catatan jujur:** proyek belum diinisialisasi Git dan belum dipublikasikan ke remote — publikasi ke GitHub/GitLab adalah langkah lanjutan | `README.md` |
+| 14 | Dokumentasi | README ini. **Publikasi:** Repository GitHub tersedia di [pipinsuryana/pbo-laravel-17-sistem-penggajian-karyawan](https://github.com/pipinsuryana/pbo-laravel-17-sistem-penggajian-karyawan) (branch `main`) | `README.md` |
 
 > **Catatan Destructor:** Keputusan tidak menggunakan `__destruct()` diambil secara sadar. Class Domain pada proyek ini adalah value object berisi nilai skalar dengan umur pendek (dibuat dan dibuang dalam satu operasi perhitungan) — tidak memegang file handle, koneksi, lock, atau referensi siklik yang membutuhkan pembersihan. Memaksakan destructor hanya akan menghasilkan kode kosong tanpa fungsi nyata.
 
