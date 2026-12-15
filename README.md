@@ -307,6 +307,7 @@ Letakkan berkas gambar tangkapan layar pada folder `docs/screenshots/` di root p
 |---------|-----------------|
 | Login | ![Halaman Login](docs/screenshots/login.png) |
 | Dashboard Admin | ![Dashboard Admin](docs/screenshots/dashboard-admin.png) |
+| Data Jabatan | ![Data Jabatan](docs/screenshots/data-jabatan.png) |
 | Data Karyawan | ![Data Karyawan](docs/screenshots/data-karyawan.png) |
 | Proses Penggajian | <!-- TODO: ganti dengan ![Proses Penggajian](docs/screenshots/payrolls.png) --> |
 | Detail Penggajian | <!-- TODO: ganti dengan ![Detail Penggajian](docs/screenshots/payroll-detail.png) --> |
