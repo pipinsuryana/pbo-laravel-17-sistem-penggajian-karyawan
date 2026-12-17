@@ -317,13 +317,25 @@ Letakkan berkas gambar tangkapan layar pada folder `docs/screenshots/` di root p
 
 ---
 
-## Video Demo (YouTube)
 
 <!-- TODO: unggah video demonstrasi aplikasi ke YouTube, lalu ganti tautan di bawah ini. -->
 
-- **Judul yang direncanakan:** Demo Aplikasi PayRoll Pro — Sistem Penggajian Karyawan
-- **Tautan:** https://www.youtube.com/watch?v=TODO-GANTI-DENGAN-ID-VIDEO
+## 🎥 Video Presentasi dan Demonstrasi
 
+**Video YouTube:**  
+https://github.com/pipinsuryana/pbo-laravel-17-sistem-penggajian-karyawan.git
+
+Video berisi presentasi proyek PayRoll Pro, demonstrasi fitur aplikasi, penjelasan penerapan konsep Pemrograman Berorientasi Objek, serta hasil pengujian aplikasi.
+
+## 🔗 Repository dan Akses Aplikasi
+
+**GitHub Repository:**  
+https://github.com/pipinsuryana/pbo-laravel-17-sistem-penggajian-karyawan.git
+
+**Alamat Aplikasi Lokal:**  
+http://payroll-management.test
+
+**Status Deployment:** Belum di-hosting secara publik. Aplikasi dijalankan secara lokal menggunakan Laravel Herd.
 ---
 
 ## Lisensi
