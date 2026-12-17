@@ -323,7 +323,7 @@ Letakkan berkas gambar tangkapan layar pada folder `docs/screenshots/` di root p
 ## 🎥 Video Presentasi dan Demonstrasi
 
 **Video YouTube:**  
-https://github.com/pipinsuryana/pbo-laravel-17-sistem-penggajian-karyawan.git
+https://youtu.be/iMQx8GQ9UiM?feature=shared
 
 Video berisi presentasi proyek PayRoll Pro, demonstrasi fitur aplikasi, penjelasan penerapan konsep Pemrograman Berorientasi Objek, serta hasil pengujian aplikasi.
 
